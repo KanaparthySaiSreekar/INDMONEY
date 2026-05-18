@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.local
+
+# Fetched data and derived reports — regeneratable, often contains PII / financial data
+data/
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
